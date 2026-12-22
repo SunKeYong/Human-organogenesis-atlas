@@ -1,0 +1,17 @@
+{
+  "map_sha256": "188fe4911a31965651570d45eef3c6d0f54f4acab949ac72100f6fc702b2f0f0",
+  "historical_unsuffixed_ids": {
+    "rank_ID_4962660": "deletion"
+  },
+  "archive_sha256": {
+    "legacy": "b9f0b48ce6c76396714987a20bdd2090b6d9a5c1d91ebcaf27a6a841a675941c",
+    "registry": "e96a14fc5ee74b0b1e6bc0fbf0be9edc1c9605ae86968618e854c50b2bcff501",
+    "early_studies": "7856f882ca2974994cc41aaca0f7ca24e2bceaa5bf9129fb5e13d677110402d0",
+    "later_studies": "d658061e52c487c76900ea4e6536dd2881e89af5f6c2aacf1f69914636881751"
+  },
+  "sha256": {
+    "legacy.tsv.gz": "c7dccf882ccaef4b21d3081ef74391fbf4a12456be05bfabced2ea1f39157e7b",
+    "registry.tsv.gz": "35d6adf7e306e8fca4eadb260ada2f091bc457d3d1f61fa78b7ad87183d882e5",
+    "studies.tsv.gz": "0842481d0a8ce284ce8fbdc111c369f199f5ddaba8c1d10325a42c3448664ed2"
+  }
+}
