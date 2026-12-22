@@ -1,0 +1,32 @@
+# working directory
+BASE_DIR: "/home/oulin/chrombpnet/chrombpnet_use_snakefile/Hs_C1CNS_neurons"
+
+# contains .narrowPeak for each sample
+INPUT_PEAK_DIR: "/home/oulin/Human_embryo_project_T250614/FileSave/1000bp_OBO/modified_peak"
+
+# contains deduped .bed for each sample
+INPUT_BED_DIR: "/home/oulin/Human_embryo_project_T250614/FileSave/sub_ID_bed_downsample/bed_after_sort"
+
+# resource directory that has genome fasta, genome sizes and blacklist information
+#    if any of these files do not exist automatically download from encode
+RESOURCE_DIR: "/home/oulin/chrombpnet/chrombpnet_tutorial/data/downloads"
+RESOURCE:
+    GENOME: "hg38.fa"
+    CHROMSIZE: "hg38.chrom.sizes"
+    BLACKLIST: "blacklist.bed.gz"
+    BLACK_TMP_BED: "temp.bed"
+
+# chromosome splits for training
+FOLD_DIR: "/home/oulin/chrombpnet/chrombpnet_tutorial/data/splits"
+FOLD: 
+  "0": "fold_0.json"
+  "1": "fold_1.json"
+  "2": "fold_2.json"
+  "3": "fold_3.json"
+  "4": "fold_4.json"
+
+CELLTYPE: ["C1.1","C1.2","C1.3","C1.4","C1.5","C1.6","C1.7","C1.8","C1.9","C1.10","C1.11","C1.12","C1.13","C1.14","C1.15","C1.16","C1.17","C1.18","C1.19","C1.20","C1.21","C1.22","C1.23","C1.24"]
+#CELLTYPE: ["C1.18"]
+
+# path to selected bias model
+BIAS_MODEL: "/home/oulin/chrombpnet/chrombpnet_fibroblast/peak_from_ArchR_1000bp/bias_model/fold_0/threshold_05/models/hs_fibroblast_1000bp_fold0_05_bias.h5"
